@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kosovo Explore - Zbulo Kosoven</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="home">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Kosovo Explore Home">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 64 64" class="emblem-svg">
+            <path d="M31 14 L38 17 L44 24 L47 32 L43 41 L36 48 L29 51 L23 45 L18 39 L19 30 L24 21 Z" fill="#d9a13b" />
+            <circle cx="24" cy="11" r="1.4" fill="#ffffff"/>
+            <circle cx="28" cy="9.5" r="1.4" fill="#ffffff"/>
+            <circle cx="32" cy="9" r="1.4" fill="#ffffff"/>
+            <circle cx="36" cy="9.5" r="1.4" fill="#ffffff"/>
+            <circle cx="40" cy="11" r="1.4" fill="#ffffff"/>
+            <circle cx="43.5" cy="13" r="1.4" fill="#ffffff"/>
+          </svg>
+        </span>
+        <span class="brand-name">Kosovo Explore</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigimi kryesor">
+        <ul id="nav-list" class="nav-list">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="qytetet.html" class="nav-link">Qytetet</a></li>
+          <li><a href="atraksionet.html" class="nav-link">Atraksionet</a></li>
+          <li><a href="login.html" class="nav-link">Login</a></li>
+          <li><a href="register.html" class="nav-link">Register</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="search-toggle-btn" class="icon-btn" aria-label="Kerko qytete ose atraksione">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button type="button" id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Hap ose mbyll menyne" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+  
+    <section class="hero-section">
+      <img src="" alt="" class="hero-bg-img" />
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="stripe-top-left" aria-hidden="true">
+        <div class="stripe-blue-sm"></div>
+        <div class="stripe-gold-sm"></div>
+      </div>
+
+      <div class="stripe-bottom-right" aria-hidden="true">
+        <div class="stripe-gold-sm"></div>
+        <div class="stripe-blue-lg"></div>
+      </div>
+
+      <div class="container hero-content-wrap">
+        <article class="hero-box">
+          <p class="hero-kicker">ZBULO KOSOVEN</p>
+          <h1 class="hero-title">Zgjidh qytetet Kosove</h1>
+          <p class="hero-subtitle">Qytete te bukura, histori e pasur, dhe vende mahnitese per te vizituar.</p>
+          <div class="hero-actions">
+            <a href="qytetet.html" class="btn btn-primary">
+              <span>Shfleto Qytetet</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#slider-section" class="btn btn-outline">
+              <span>Shiko Sliderin</span>
+            </a>
+          </div>
+        </article>
+      </div>
+
+    
+      <div class="container feature-bar-wrap">
+        <div class="feature-bar">
+          <a href="qytetet.html" class="feature-item">
+            <i class="fa-solid fa-location-dot feature-icon"></i>
+            <span>Qytete te<br />bukura</span>
+          </a>
+          <a href="atraksionet.html" class="feature-item">
+            <i class="fa-solid fa-landmark feature-icon"></i>
+            <span>Trashegimi<br />kulturore</span>
+          </a>
+          <a href="atraksionet.html" class="feature-item">
+            <i class="fa-solid fa-mountain feature-icon"></i>
+            <span>Natyre<br />mahnitese</span>
+          </a>
+          <a href="register.html" class="feature-item">
+            <i class="fa-regular fa-heart feature-icon"></i>
+            <span>Kosove,<br />shtepia jone</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  
+    <section id="slider-section" class="content-section slider-section" aria-labelledby="slider-heading">
+      <div class="container">
+        <div class="section-head">
+                 <h2 id="slider-heading" class="section-title">Pamje te Perzgjedhura nga Kosova</h2>
+          <p class="section-subtitle">Navigoni mes 4 destinacioneve ikonike duke perdorur butonat ose pikat treguese</p>
+        </div>
+
+        <div class="slider-wrapper">
+          <button type="button" id="slider-prev" class="slider-arrow prev-arrow" aria-label="Imazhi paraardhës">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+
+          <div class="slider-viewport">
+            <div id="slider-track" class="slider-track">
+              <article class="slide-item">
+                <img src="https://th.bing.com/th/id/R.6425e3fdbc93f7218a94fd7c8cf1a6ea?rik=JwLi7QVe0z30OA&riu=http%3a%2f%2fdardaniapress.com%2fwp-content%2fuploads%2f2021%2f03%2fprizreni-1.jpg&ehk=IbFuZlEi4%2flSsMvFx8%2bqnBoWc4ZD%2fp7x7OvoreHlnVE%3d&risl=&pid=ImgRaw&r=0" alt="Kalaja e Prizrenit" />
+                <div class="slide-caption">
+                  <span class="slide-tag">Prizren</span>
+                  <h3>Kalaja e Prizrenit &amp; Qyteti i Vjeter</h3>
+                  <p>Prizreni,Trashegimia historike dhe kultiura e Kosoves</p>
+                </div>
+              </article>
+
+              <article class="slide-item">
+                <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=1400&q=80" alt="Ujevarat e Mirushes" />
+                <div class="slide-caption">
+                  <span class="slide-tag">Kline / Malisheve</span>
+                  <h3>Ujevarat e Mirushes</h3>
+                  <p>Pasuri natyrore e Kosoves</p>
+                </div>
+              </article>
+
+              <article class="slide-item">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1400&q=80" alt="Bjeshket e Nemuna dhe Rugova" />
+                <div class="slide-caption">
+                  <span class="slide-tag">Peje</span>
+                  <h3>Gryka e Rugoves &amp; Bjeshket e Nemuna</h3>
+                  <p>Shkembinj madheshtore, ajer i paster malor dhe shtigje te shumta ecjeje.</p>
+                </div>
+              </article>
+
+              <article class="slide-item">
+                <img src="https://prishtinalive.com/wp-content/uploads/2025/06/new-born-prishtina-.jpg" alt="Prishtina" />
+                <div class="slide-caption">
+                  <span class="slide-tag">Prishtine</span>
+                  <h3>Kryeqyteti Prishtina</h3>
+                  <p>Qender urbane plot gjalleri, kulture bashkekohore dhe hapesira te gjelbra.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <button type="button" id="slider-next" class="slider-arrow next-arrow" aria-label="Imazhi pasardhes">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+
+        <div id="slider-dots" class="slider-dots" role="tablist" aria-label="Zgjidh slajdin"></div>
+      </div>
+    </section>
+
+  
+    <aside class="container info-banner-wrap">
+      <div class="info-banner">
+        <div class="info-banner-text">
+          <h3>Planifikoni viziten tuaj te radhes</h3>
+          <p>Krijo llogari falas per te ruajtur destinacionet e preferuara dhe per te eksploruar te gjitha qytetet.</p>
+        </div>
+        <div class="info-banner-actions">
+          <a href="atraksionet.html" class="btn btn-primary">Shiko Atraksionet</a>
+          <a href="login.html" class="btn btn-outline">Kycu</a>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  
+  <div id="search-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+    <div class="modal-card search-card">
+      <div class="search-header">
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        <input id="search-input" type="text" placeholder="Kerko qytete ose atraksione" />
+        <button type="button" id="search-close-btn" class="close-btn" aria-label="Mbyll kerkimin">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
+
+
+  <div id="detail-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-media">
+        <img id="modal-img" src="" alt="" />
+        <button type="button" id="detail-close-btn" class="close-btn modal-close-pos" aria-label="Mbyll dritaren">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <span id="modal-badge" class="modal-badge"></span>
+      </div>
+      <div class="modal-body">
+        <h3 id="modal-title" class="modal-title"></h3>
+        <p id="modal-desc" class="modal-desc"></p>
+        <div class="modal-footer-actions">
+          <button type="button" id="detail-ok-btn" class="btn btn-primary">Mbyll</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <h3>Kosovo Explore</h3>
+        <p>Udhezues digjital per qytetet, trashegimine kulturore dhe bukurite natyrore te Kosoves.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Faqe te shpejta</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="qytetet.html">Qytetet</a></li>
+          <li><a href="atraksionet.html">Atraksionet</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </div>
+      <div class="footer-meta">
+        <h4>Informacion</h4>
+        <p>Punim akademik HTML, CSS (Flexbox) &amp; JavaScript.</p>
+        <p class="copyright">&copy; 2026 Kosovo Explore. Te gjitha te drejtat e rezervuara.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
