@@ -2,7 +2,7 @@ const cities = [
   {
     name: "Prishtina",
     region: "Kryeqyteti i Kosovës",
-    image: "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/6a/bf/2a/pristina-national-library.jpg?w=1200&h=1200&s=1",
+      image: "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/6a/bf/2a/pristina-national-library.jpg?w=1200&h=1200&s=1",
     desc: "Prishtina është qendra administrative, kulturore dhe universitare e Kosovës, e njohur për monumentin NEWBORN, Bibliotekën Kombëtare dhe jetën dinamike."
   },
   {
