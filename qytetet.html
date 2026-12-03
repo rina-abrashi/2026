@@ -73,6 +73,40 @@
     </section>
   </main>
 
+<div id="search-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+    <div class="modal-card search-card">
+      <div class="search-header">
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        <input id="search-input" type="text" placeholder="Kërko qytete ose atraksione (p.sh. Prizren, Mirusha)..." />
+        <button type="button" id="search-close-btn" class="close-btn" aria-label="Mbyll kërkimin">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <div id="detail-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-media">
+        <img id="modal-img" src="" alt="" />
+        <button type="button" id="detail-close-btn" class="close-btn modal-close-pos" aria-label="Mbyll dritaren">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <span id="modal-badge" class="modal-badge"></span>
+      </div>
+      <div class="modal-body">
+        <h3 id="modal-title" class="modal-title"></h3>
+        <p id="modal-desc" class="modal-desc"></p>
+        <div class="modal-footer-actions">
+          <button type="button" id="detail-ok-btn" class="btn btn-primary">Mbyll</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="stat
+  us" aria-live="polite"></div>
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
@@ -91,7 +125,7 @@
       </div>
       <div class="footer-meta">
         <h4>Informacion</h4>
-        <p>Punim akademik HTML, CSS  & JavaScript.</p>
+         <p>Email:kosovaexplore@gmail.com </p>
         
       </div>
     </div>
