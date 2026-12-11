@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atraksionet Turistike — Kosova Explore</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="atraksionet">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Kosova Explore Home">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 64 64" class="emblem-svg">
+            <path d="M31 14 L38 17 L44 24 L47 32 L43 41 L36 48 L29 51 L23 45 L18 39 L19 30 L24 21 Z" fill="#d9a13b" />
+            <circle cx="24" cy="11" r="1.4" fill="#ffffff"/>
+            <circle cx="28" cy="9.5" r="1.4" fill="#ffffff"/>
+            <circle cx="32" cy="9" r="1.4" fill="#ffffff"/>
+            <circle cx="36" cy="9.5" r="1.4" fill="#ffffff"/>
+            <circle cx="40" cy="11" r="1.4" fill="#ffffff"/>
+            <circle cx="43.5" cy="13" r="1.4" fill="#ffffff"/>
+          </svg>
+        </span>
+        <span class="brand-name">Kosova Explore</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigimi kryesor">
+        <ul id="nav-list" class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="qytetet.html" class="nav-link">Qytetet</a></li>
+          <li><a href="atraksionet.html" class="nav-link active">Atraksionet</a></li>
+          <li><a href="login.html" class="nav-link">Login</a></li>
+          <li><a href="register.html" class="nav-link">Register</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="search-toggle-btn" class="icon-btn" aria-label="Kërko qytete ose atraksione">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button type="button" id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Hap ose mbyll menynë" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="content-section">
+      <div class="stripe-top-left" aria-hidden="true">
+        <div class="stripe-blue-sm"></div>
+        <div class="stripe-gold-sm"></div>
+      </div>
+      <div class="stripe-bottom-right" aria-hidden="true">
+        <div class="stripe-gold-sm"></div>
+        <div class="stripe-blue-lg"></div>
+      </div>
+
+      <div class="container">
+        <div class="section-head">
+          <h1 class="section-title">Atraksionet Turistike</h1>
+          <p class="section-subtitle">Vizitoni vendet më të bukura në Kosovë</p>
+        </div>
+
+        <div id="attractions-grid" class="cards-grid attractions-grid-4"></div>
+
+        <div class="center-action">
+          <button type="button" id="toggle-more-attractions" class="btn btn-primary">
+            <span id="more-attractions-label">Më shumë atraksione</span>
+            <i id="more-attractions-icon" class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  
+  <div id="search-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+    <div class="modal-card search-card">
+      <div class="search-header">
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        <input id="search-input" type="text" placeholder="Kërko qytete ose atraksione " />
+        <button type="button" id="search-close-btn" class="close-btn" aria-label="Mbyll kërkimin">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  
+  <div id="detail-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-media">
+        <img id="modal-img" src="" alt="" />
+        <button type="button" id="detail-close-btn" class="close-btn modal-close-pos" aria-label="Mbyll dritaren">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <span id="modal-badge" class="modal-badge"></span>
+      </div>
+      <div class="modal-body">
+        <h3 id="modal-title" class="modal-title"></h3>
+        <p id="modal-desc" class="modal-desc"></p>
+        <div class="modal-footer-actions">
+          <button type="button" id="detail-ok-btn" class="btn btn-primary">Mbyll</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <h3>Kosova Explore</h3>
+        <p>Udhëzues digjital për qytetet, trashëgiminë kulturore dhe bukuritë natyrore të Kosovës.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Faqe të shpejta</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="qytetet.html">Qytetet</a></li>
+          <li><a href="atraksionet.html">Atraksionet</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </div>
+      <div class="footer-meta">
+        <h4>Informacion</h4>
+        <p>Email:kosovaexplore@gmail.com </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
